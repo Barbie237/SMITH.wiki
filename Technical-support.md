@@ -32,14 +32,12 @@ Lors de la création d'un nouveau utilisateur on affecte directement la langue d
 Pour réaliser cela, nous avons juste rajouter quelques champs recquis, ensuite implémenté quelques computed pour retourner les resultats de nos calculs.
 
 # 9. Mise sur pieds du module AgriculturalLoan
+Pour mettre sur pieds le module AgriculturalLoan, nous avons premièrement crée une API dans le backend qui permet de générer les liens pour accéder à un formulaire. Une fois le lien généré, nous pouvons accéder au formulaire d'analyse agropastorale. Nous avons crée trois API, une API qui permet d'enregistrer le formulaire, une autre pour le modifier et une dernière qui permet de recupérer et afficher ce formulaire. Ce formulaire est constitué de plusieurs mini-formulaires, avec des mesures de validation et de sécurité stricte avec des Champs obligatoires, une sauvegarde progressive et une sauvegarde définitive. une Barre de progression qui change en fonction de la sauvegarde progressive. 
 
 # 10. Création des Farmers à travers l'application mobile
+Pour ceéer les producteurs à travers le mobile, il était question de créer une interface pour pouvoir récupérer les différentes informations sur le pharmer avec des critères de validatons strictes. Aussi nous avons créer une API qui permettra de sauvegarder ces farmers.
 
-
-# 11. Choix des zones pour les supervisuers lors de la création des Users
-
-
-# 12. Selection et sauvegarde des diagrammes dans Bashboard et mise sur pieds de la carte
-
+# 11. Selection et sauvegarde des diagrammes dans Bashboard et mise sur pieds de la carte
+Lescénario est le meme que celui de la sauvegarde des projets et des producteurs en fonction des utilisateurs.
 
 
