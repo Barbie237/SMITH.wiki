@@ -25,12 +25,12 @@ Les test s'éffectuent comme suite :
 Comme changement à venir, il serra question de permettre la création des projets à travers le processus USSD lié à Orange Sénégal.
 
 # 3. # Création, sauvegarde et affichage du formulaire d'analyse d'impact
-Cette partie permet de mesurer l’impact positif que l’entreprise a sur ses producteurs. Alors il a été question de créer une interface sur le mobile afin de remplir le formulaire, le sauvegarder et de l'afficher sur l'application web.
+Cette partie permet de mesurer l’impact positif que l’entreprise a sur ses producteurs. Alors il a été question de créer une interface afin de remplir le formulaire, le sauvegarder et de l'afficher.
 La pocédure de test est la suivante : 
- * Un agent(de cette l'instance des test) se connecte à l'application web, va à l'interface liée à l'analyse d'impact.
- * Sélectionnez le projet conçerné, ensuite remplissez toutes les informations;
+ * Positionnez-vous sur l'instance liée aux tests, accédez à l'interface "Projets";
+ * Sélectionnez le projet conçerné et entrer dans l'onglet "Analyse d'impact", ensuite remplissez toutes les informations;
  * Et cliquez sur Enregistrer;
- * C'est à partir de là qu'on peut visualiser le formulaire d'analyse d'impact sur l'application web dans les sous-onglets de FarmersProjects 
+ * On peut visualiser le formulaire d'analyse d'impact dans les sous-onglets de FarmersProjects 
 
 # 4. # Coloriation des dates des taches (simples ou spéciales) assignées selon les périodes.
 Cette partie est liée aux différentes taches (simples ou spéciales) qui seront assignées aux agents. Lorsqu'un utilisateur (superviseur) crèe une tache il assigne une date limite de réalisation pour cette tache. Si le superviseur n'entre pas dans chacunes des taches, il ne saura pas exactement quand est ce que les taches sont réalisées, ni lorsqu'elles sont déjà à un jour de la date limite, ni lorsqu'elles ont dépassées la date limite sans etre réalisées. Pour palier à celà nous avons mis un système de coloriage qui lui permettra de savoir lorsque les taches sont à un jour de la date limite et n'ont pas encore été réalisée, si les taches ont déjà été réalisées, si la date limite est déjà passée et les taches n'ont pas encore été réalisées.
@@ -75,12 +75,12 @@ Les test s'éffectuent comme suit :
 * Enfin cliquez sur le bouton "Enregistrer" pour enregistrer les informations finançières remplies.
 Pour accéder aux informations finançières remplies, dirigez-vous sur l'application Web dans le projet concerné, entrez dans ce projet (Dans la partie Information financières) et vous verrez le formulaire d'analyse de risques financier.
 
-# 8. # Mise sur pieds du module AgriculturalLoan
+# 9. # Mise sur pieds du module AgriculturalLoan
 AgriculturalLoan représente un formulaire d'analyse agropastorale dont l'objectif marque la première étape de la demande du crédit agricole qui sera rempli par un producteur avec l'assistance d'un agent (Si le besoin se fait ressenti). 
 Auparavant, lorsqu'un agriculteur voulait un crédit agricole, il éffectuait directement une analyse de risque financiers et à partir de là on pouvait lui accorder un crédit agricole. 
 
 Comme changement apporté, nous avons entièrement mis sur pieds le formulaire d'analyse agropastorale. Avant, c'était lorsqu'on remplissait le formulaire d'analyse finançière qu'on pourvait savoir si le projet était éligible pour le finançement ou pas, à travers la décision donnée par l'analyste financier. Maintenant le processus de demande de crédit se fait d'abord par une analyse agropastorale Ensuite une analyse de risque financier. Lorsqu'un producteur souhaite etre financé, après son enregistrement sur la plateforme, on crée son projet.et on lui envoit le lien qui lui permetta d'acceder au formulaire de demande de crédit en ligne. Lorsqu'il finit de remplir ce formulaire, il soumet. Après analyse et étude de ces réponses, on peut determiner si le crédit peut lui etre accordé ou pas. Si il est éligible, maintenant un agent intervient pour remplir avec lui le formulaire d'analyse de risques finançiers. Celà permet à l'agent de vérifier si les informations remplies sur le formulaire d'analyse agropastorale étaient vraies et du coté du producteur celà lui permet de moins dépenser car après le remplissage du formulaire d'analyse agropastorale il saura si son projet est éligible ou pas avant de remplir le formulaire d'analyse financière qui s'avère etre couteux. Ainsi le processus de demande de crédit se fait en deux étapes : formulaire d'analyse agropastorale et formulaire d'analyse de risque financiers.
-Pour réaliser ce changement, nous avons mis sur pieds plusieurs formulaires pour récuperer les informations avec des mesures de validation et de sécurité stricte avec des Champs oblogatoires et une sauvegarde progressive, une Barre de progression lors du remplissage du formulaire, Position du curseur sur le premier input lorsqu'on clique sur Suivant d'un formulaire à l'autre, aussi plusieurs API ont été mise sur pieds notamment l'API de génération du lien (qui ne nécessite pas de s'authentifier pour avoir accès), les APi de sauvegarde et d'édition du formulaire. 
+Pour réaliser ce changement, nous avons mis sur pieds plusieurs formulaires pour récuperer les informations avec des mesures de validation et de sécurité stricte avec des Champs obligatoires et une sauvegarde progressive, une Barre de progression lors du remplissage du formulaire, Position du curseur sur le premier input lorsqu'on clique sur Suivant d'un formulaire à l'autre, aussi plusieurs API ont été mise sur pieds notamment l'API de génération du lien (qui ne nécessite pas de s'authentifier pour avoir accès), les APi de sauvegarde et d'édition du formulaire. 
 La procédure de test est la suivante : 
 * Positionnez-vous sue l'instance liée aux test, créer le producteur en question, ensuite son projet;
 * Une fois son projet crée, génerer son lien;
@@ -98,16 +98,7 @@ La procédure de test s'éxécute comme suite :
 * Enfin cliquez sur le bouton "Enregistrer" pour sauvegarder les informations du farmer remplies.
 Pour accéder aux informations du farmer remplies, dirigez-vous sur l'application Web dans l'interface des farmers et vous verrez le farmer que vous venez d'enregistrer.
 
-# 11. # Choix des zones pour les supervisuers lors de la création des Users
-Users est un des modules phares de l'application qui permet l'enregistrement des utilisateurs qui auront accès à la plateforme. En créant l'utilsateur, on lui donne des droits d'accès associés à différents types d'utilisateurs parmi lesquels : l'agent, le superviseur, l'analyste financier, l'administrateur, le super administrateur, l'utilisateur démo, l'analyste financier démo.
-Comme changement apporté nous pouvons parler déjà la création de son interface web, l'implémentation de la fonctionnalité qui permet d'éffectuer les restrictions en fonction des droits d'accès et aussi l'implémentation des phénomènes des zones. Phénomène qui permet de placer un utilisateur dans une zone bien définie. Pour un meilleur management et une meilleure gestion au niveau du superviseur, lorsqu'on crèe un superviseur afin qu'il supervise une(des) zone(s) on lui attribue aussi ses zones. 
-* Après s'etre positionner dans l'instance liée aux tests, accédez à l'interface Users;
-* Cliquez sur l'onglet "créer un user";
-* Ensuite un formulaire s'affiche, veuillez remplir toutes les informations du User, assignez lui une instance et une(ou des zones);
-* Enfin cliquez sur le bouton "Sauvegarder". 
-Votre User enfin crée, vous pouvez accéder à ce dernier sur l'interface des Utilisateurs, le modifier ou meme le supprimer. 
-
-# 12. # Selection et sauvegarde des diagrammes dans Bashboard et mise sur pieds de la carte
+# 11. # Selection et sauvegarde des diagrammes dans Bashboard et mise sur pieds de la carte
 Dashboard est un module de notre application qui est considéré comme l'outil utilisé pour le suivi, l'analyse et l'affichage des données. Auparavant, il n'y avait que les diagrammes diposés qui pouvaient sélectionnés par les utilisateurs alors il était question de sauvegarder ces diagrammes sélectionnés en fonction des users et mettre sur pieds la carte de localisation des projets. Pour les réaliser nous avons mis sur pieds le meme processus implémenté dans la sauvegarde des FarmersProjets et Famers.
 La procédure de test est la suivante : 
  * Allez Sur l'interface mobile dans l'instance liée aux tests, et positionnez-vous sur l'interface liée aux FarmersProjets ou aux Farmers.
