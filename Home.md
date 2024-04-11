@@ -1,17 +1,13 @@
 Welcome to the AgrixTech wiki!
 
-Cette documentation consiste à présenter tous les changements importants qui ont été fait dans les dernières mises à jour et dans les versions à venir, présenter les processus mis en oeuvre pour la réalisation de ces changements et l'ensemble des tests éffectués pour chaque changement.
+ Cette documentation consiste à présenter tous les changements importants qui ont été fait dans les dernières mises à jour et ceux qui seront faits dans les versions à venir et présenter les processus mis en oeuvre pour la réalisation de ces changements. Pour une meilleure compréhension de la plateforme, veuillez consulter son guide d'utilisation : https://docs.google.com/document/d/18O7j9M_F_p6R4t_qZ8aNG88efev4IkEY/edit
 
-Les différents changements importants éffectués lors des dernières mise à jour associés aux processus mis en oeuvre pour la réalisation de ces changeme. et de sécurité strictents et procédures de test ainsi que les différents changements importants à venir sont :
-
-# 1. # Selection des éléments de farmersProjects ou Farmers dans les dataTable et sauvegarde des élements cochés en fonction d'un user
-FarmersProjects et Farmers sont constituées de plusieurs élemennts. Ces éléments sont contenus dans un dataTable. Pour ne pas avoir un datatable saturé, on a mis sur pieds une fonctionnalité qui permet de filtrer/selectionner les éléments. Ce filtrage a été mis sur pieds pour donner la possibilité à un utilisateur de ne voir que ce qu'il veut voir, rendant sa tache plus précise et conçise. Nous avons penser à pouvoir sauvegarder les éléments sélectionnés par l'utilisateur afin que lorsqu'il se déconnecte et se reconnecte qu'il n'ait plus à éffectuer la meme action qui peut s'avérer etre fastidieuse pour utilisateur. Ceci a permit d'améliorer l'expérience utilisateur.
-La procédure de test est la suivante:
- * Allez Sur l'interface mobile dans l'instance liée aux tests, et positionnez-vous sur l'interface liée aux FarmersProjets ou aux Farmers.
- * Sur l'interface choisie vous allez remarquer un datatable affiché avec plusieurs éléments dans le tableau;
- * En dessus du datatable, il y'a une icone de filtrage, cliquez sur cette icone;
- * Après avoir cliqué sur cette icone, vous verrez tous les élements qui existent, certains cochés par défaut et d'autres non. Ensuite modifiez la configuration soit en cochant ou en décochant les élements;
- * Cliquez sur "Enregistrer". Lorsque vous revenez sur l'interface des FarmersProjects ou Farmers, vous verez que le datatable est à présent disposé selon votre configuration.
+# 1. # Selection des éléments de farmersProjects dans les dataTable et sauvegarde des élements cochés en fonction d'un user
+En plus du filtrage des projets, la sauvegarde du filtrage a été implémentée. Afin que lorsqu'il se déconnecte et se reconnecte, qu'il ait toujours accès à ces dernières informations.
+Pour réaliser ce changement, nous avons procédé comme suite : 
+Dans le dossier source, accédez au dossier components, ensuite au fichier  **home**. Dans le template il y'a une nouvelle structure de modale inplémentée. Ce modal se déclenche lors du click de l'icone des filtres située avant le datatable à l'extrémité gauche de la page à travers un identifiant id="selectColumn". A la fin du formulaire Dans le modal, nous avons implémenté un bouton Enregistrer. Le click de ce bouton permet l'appel d'une methode permettant d'éffectuer la sauvegarde. Cette methode dont le nom est "saveFields", retourne le résultat d'une méthode venant du store "user.store.js". Dans ce store, la méthode en question s'appelle "saveFieldSelectedProject". Cette methode consomme une API implémentée depuis le backend nécéssitant une authorization (authentification) à travers le bearer tokeng utilisé,  et éffectue une methode "Patch" à travers l'endpoint : "https://us-central1-agrix-chat.cloudfunctions.net/agrixAdvisor/V1/management/users/saveFieldSelectedProject/${currentUserID}". La requete prend en paramètre l'id du user, les datas passés sont sous un format json (key:value) et le resultat retourné est aussi sous un format json. Le role du patch ici est de mettre à jour l'objet "field_array_selected_project" qui dans la collection farmers_project.
+**Exemple** de donnée d'entrée : { "agent_name" :false, "country" :true}, 
+Le resultat sera : "farmers_project" :{"field_array_selected_project" :{"agent_name" :false, "country" :true}}.
 
  
  # 2. # Notification lorsqu'il y'a une (des) nouvelles taches pour un projet dans l'interface FarmersProject
