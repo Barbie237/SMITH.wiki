@@ -96,8 +96,23 @@ Le fichier 📄 firebase.json joue un rôle crucial dans la configuration de not
 
 le fichier 📄 index.html joue un rôle crucial en tant que point d'entrée de notre application web monopage (SPA). Il sert à initialiser l'environnement de l'application et à charger les composants Vue.js qui constituent l'interface utilisateur. Il s'agit d'un fichier HTML standard qui contient la structure de base de la page web, dans lequel notre application Vue.js s'exécute. Le fichier 📄 index.html agit comme le point d'entrée de votre application SPA, initialisant l'environnement, chargeant les composants Vue.js et intégrant les services Firebase.
 
+├───📄 package-lock.json
 
+Le fichier 📄 package-lock.json joue un rôle crucial dans la gestion des dépendances JavaScript de votre application. Il s'agit d'un fichier généré automatiquement qui contient une arborescence verrouillée des dépendances et de leurs versions exactes, garantissant une reproduction cohérente de l'environnement de développement et de production. Il s'agit d'un fichier JSON qui contient des informations détaillées sur les dépendances de votre projet, y compris les versions, les liens de téléchargement et les dépendances imbriquées. Il garantit une reproductibilité, une installation cohérente et un verrouillage des versions des dépendances, contribuant ainsi à un développement fluide et à un déploiement fiable de votre application.
 
+├───📄 package.json
 
+Le fichier 📄 package.json joue un rôle crucial dans la gestion des dépendances JavaScript et la définition des métadonnées de l'application. Il s'agit d'un fichier standardisé qui décrit les informations essentielles sur notre projet, telles que le nom, la version, les dépendances requises et les scripts de développement. C'est un fichier JSON qui suit une structure définie, comprenant des champs obligatoires et facultatifs. Le fichier 📄 package.json fournit une description claire de notre application, gère les dépendances JavaScript, facilite la reproductibilité et automatise les tâches de développement, contribuant ainsi à un développement efficace et à une maintenance simplifiée de votre projet. Le fichier 📄 package.json répertorie les dépendances déclarées par le projet, tandis que le fichier 📄 package-lock.json enregistre les versions exactes résolues pour toutes ces dépendances et leurs dépendances imbriquées.
 
+├───📄 README.md
 
+Le fichier 📄 README.md joue un rôle crucial en tant que documentation de base pour votre projet. Il s'agit d'un fichier rédigé au format Markdown qui fournit des informations essentielles sur l'application, son installation, son utilisation et ses fonctionnalités. Il s'agit d'un fichier texte brut utilisant la syntaxe Markdown pour formater le texte, ajouter des titres, des listes, des images et d'autres éléments de mise en forme, Dans notre cas ce fichier représente le fichier 📄 README.md.
+
+├───📄 static.json
+le fichier 📄 static.json est utilisé pour configurer le routage côté client dans un environnement de déploiement Firebase pour notre application Vue.js. Il définit les règles de réécriture d'URL pour diriger les requêtes vers le fichier index.html de notre application. La decomposition des configurations se fait comme suite :  
+* root (chaîne de caractères):Spécifie le répertoire racine de l'application Vue.js compilée à partir de notre code source. Dans notre cas, il est défini sur "dist".
+* clean_urls (booléen):Active la fonctionnalité "URL propres" de Firebase Hosting. Dans notre cas c'est **true**, cela garantit que les URL de notre application ne contiennent pas d'extensions de fichier et ressemblent à des URL traditionnelles basées sur un chemin (par exemple, /).
+* routes (objet):Définit les règles de réécriture d'URL pour le routage côté client. Dans notre cas, il existe une seule règle qui correspond à toutes les URL (/**) et les réécrit vers le fichier index.html.
+
+└───📄 vite.config.js
+Le fichier 📄 vite.config.js joue un rôle crucial dans la configuration du processus de développement et de génération de l'application. Il s'agit d'un fichier JavaScript qui utilise l'API de configuration de Vite pour définir des options et des plugins pour personnaliser l'environnement de développement et de génération.
