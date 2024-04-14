@@ -116,3 +116,132 @@ le fichier 📄 static.json est utilisé pour configurer le routage côté clien
 
 └───📄 vite.config.js
 Le fichier 📄 vite.config.js joue un rôle crucial dans la configuration du processus de développement et de génération de l'application. Il s'agit d'un fichier JavaScript qui utilise l'API de configuration de Vite pour définir des options et des plugins pour personnaliser l'environnement de développement et de génération.
+
+Maintenant, parlons de l'arborescence générale de l'application :
+
+├───📁 .firebase/
+│   ├───📄 hosting.cHVibGlj.cache
+│   └───📄 hosting.ZGlzdA.cache
+├───📁 .github/
+│   └───📁 workflows/
+│       └───📄 firebase-hosting-push.yml
+├───📁 .vscode/
+│   └───📄 extensions.json
+├───📁 public/
+│   └───📁 img/
+│       ├───📄 frenchFlag.png
+│       └───📄 ukFlag.png
+├───📁 src/
+│   ├───📁 assets/
+│   │   ├───📁 css/
+│   │   │   ├───📄 dashboard.css
+│   │   │   └───📄 main.css
+│   │   ├───📁 images/
+│   │   │   ├───📄 icon3.jpeg
+│   │   │   └───📄 logo.png
+│   │   ├───📄 base.css
+│   │   └───📄 logo.svg
+│   ├───📁 components/
+│   │   ├───📄 AgriculturalLoanForm.vue
+│   │   ├───📄 ChartCredit.vue
+│   │   ├───📄 ChartFarmerAge.vue
+│   │   ├───📄 ChartFarmerAgeFinanced.vue
+│   │   ├───📄 ChartFarmerGenre.vue
+│   │   ├───📄 ChartFarmerSurvey.vue
+│   │   ├───📄 ChartFinancedSource.vue
+│   │   ├───📄 ChartFinancialFarmer.vue
+│   │   ├───📄 ChartProdFinancedZoneGenre.vue
+│   │   ├───📄 ChartProjectFinanced.vue
+│   │   ├───📄 ChartSource.vue
+│   │   ├───📄 ChartWomenFinanced.vue
+│   │   ├───📄 Dashboard.vue
+│   │   ├───📄 DraftFinancial.vue
+│   │   ├───📄 EditProject.vue
+│   │   ├───📄 EmailVerification.vue
+│   │   ├───📄 Farmer.vue
+│   │   ├───📄 FarmerGroup_.vue
+│   │   ├───📄 FarmersGroup.vue
+│   │   ├───📄 FarmersZone.vue
+│   │   ├───📄 FinancialInfoResume.vue
+│   │   ├───📄 FinancialRisk.vue
+│   │   ├───📄 ForgotPassword.vue
+│   │   ├───📄 FullAccessRequest.vue
+│   │   ├───📄 Home.vue
+│   │   ├───📄 LoanDatasInfosResume.vue
+│   │   ├───📄 Login.vue
+│   │   ├───📄 Map_zone_project.vue
+│   │   ├───📄 NoteForm.vue
+│   │   ├───📄 Plant.vue
+│   │   ├───📄 ProjectDetail.vue
+│   │   ├───📄 ProjectInfoResume.vue
+│   │   ├───📄 ProjectResume.vue
+│   │   ├───📄 Recommandation.vue
+│   │   ├───📄 Signup.vue
+│   │   ├───📄 SoilAnalysis.vue
+│   │   ├───📄 Statistics.vue
+│   │   ├───📄 Tasks.vue
+│   │   ├───📄 TasksAssignments.vue
+│   │   └───📄 users.vue
+│   ├───📁 config/
+│   │   ├───📄 apikey.js
+│   │   └───📄 config.js
+│   ├───📁 Icons/
+│   │   ├───📄 croix-plus.png
+│   │   ├───📄 edit.svg
+│   │   ├───📄 left-arrow-square-svgrepo-com.svg
+│   │   ├───📄 right-arrow-square-svgrepo-com.svg
+│   │   └───📄 sack-dollar-solid.svg
+│   ├───📁 img/
+│   │   ├───📄 frenchFlag.png
+│   │   └───📄 ukFlag.png
+│   ├───📁 permissions/
+│   │   └───📄 permissions.js
+│   ├───📁 router/
+│   │   └───📄 index.js
+│   ├───📁 stores/
+│   │   ├───📄 agriculturalLoanForm.store.js
+│   │   ├───📄 auth.store.js
+│   │   ├───📄 farmer.store.js
+│   │   ├───📄 farmergroup.store.js
+│   │   ├───📄 farmerzone.store.js
+│   │   ├───📄 finantial.store.js
+│   │   ├───📄 fullAcess.store.js
+│   │   ├───📄 group.store.js
+│   │   ├───📄 impactanalysis.store.js
+│   │   ├───📄 note.store.js
+│   │   ├───📄 plant.store.js
+│   │   ├───📄 project.store.js
+│   │   ├───📄 recommandation.store.js
+│   │   ├───📄 seed.store.js
+│   │   ├───📄 soilanalysis.store.js
+│   │   ├───📄 statistics.store.js
+│   │   ├───📄 task.store.js
+│   │   ├───📄 taskassignment.store.js
+│   │   ├───📄 user.store.js
+│   │   └───📄 zone.store.js
+│   ├───📁 views/
+│   │   └───📄 AboutView.vue
+│   ├───📄 App.vue
+│   ├───📄 main.js
+│   └───📄 translate.js
+├───📄 .firebaserc
+├───📄 .gitignore
+├───📄 firebase.json
+├───📄 index.html
+├───📄 package-lock.json
+├───📄 package.json
+├───📄 README.md
+├───📄 static.json
+└───📄 vite.config.js
+
+├───📁 .firebase/
+ Le dossier 📁 .firebase/ est constitué de deux fichiers qui sont des fichiers cache utilisés par Firebase Hosting pour stocker les métadonnées de l'application Vue.js déployée parmi lesquels : 
+* ├───📄 hosting.cHVibGlj.cache : Ce fichier stocke les métadonnées mises en cache pour le répertoire public de votre déploiement Firebase Hosting; Il contient des informations sur les fichiers et les répertoires dans le dossier public, qui est généralement l'endroit où se trouvent les ressources. Il contient des informations sur les fichiers et les répertoires dans le dossier public, qui est généralement l'endroit où se trouvent les ressources compilées de l'application.
+
+* └───📄 hosting.ZGlzdA.cache : Ce fichier stocke les métadonnées mises en cache pour le répertoire de distribution de notre déploiement Firebase Hosting. Il contient des informations sur les fichiers et les répertoires dans le dossier **dist**, qui est généralement l'endroit où se trouvent les fichiers de construction prêts à la production de l'application
+
+├───📁 .github/
+│   └───📁 workflows/
+Le dossier 📁 .github/ contient un autre dossier qui s'appelle 📁 workflows/ qui est un repertoire définissant un workflow GitHub Actions automatisé pour déployer notre application Vue.js sur Firebase Hosting. Ce meme dossier contient ensuite un fichier aui se nomme 📄 firebase-hosting-push.yml
+
+* └───📄 firebase-hosting-push.yml : C'est un fichier qui permet de définir les étapes à suivre pour déployer l'application Vue.js sur Firebase Hosting chaque fois que du code est poussé vers le dépôt GitHub.
