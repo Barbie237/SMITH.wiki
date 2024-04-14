@@ -87,5 +87,17 @@ Le fichier 📄 .gitignore est un fichier de configuration utilisé par Git pour
 Le fichier 📄 firebase.json joue un rôle crucial dans la configuration de notre application Firebase. Il contient des informations essentielles sur le projet, telles que les services Firebase activés, les règles de base de données et les paramètres de déploiement. Il s'agit d'un fichier JSON qui contient des paires clé-valeur pour définir les différentes configurations de notre application. l permet de définir et de gérer les paramètres de configuration de notre application, garantissant une expérience de développement fluide, un déploiement simplifié et une sécurité des données renforcée. Dans notre cas, il est constitué comme suit : 
 ![https://github.com/Barbie237/Barbie237/assets/90659365/99b19c0a-d628-43c1-996a-b2f3a0c7a3a0](FirebaseJson)
 
+**hosting**: Ce bloc de clés définit les paramètres liés à l'hébergement Firebase.
+**public** (chaîne de caractères): Définit le répertoire contenant les fichiers statiques de votre application Vue.js à déployer (par exemple, HTML, CSS, JavaScript). Dans ce cas, il est défini sur "dist";
+**ignore** (tableau de chaînes de caractères): Spécifie une liste de fichiers et de modèles à exclure du déploiement. Voici ce qui est exclu dans notre cas: firebase.json, les fichiers cachés, le repertoire node 📁 node_modules.
+**rewrites** (tableau d'objets): Définit les règles de réécriture pour le routage côté client dans une application monopage (SPA) constitué du champ source qui ne correspond à n'importe quel chemin et du champ destination qui en cas de route non correspondante, réécrit la requête vers /index.html. 
+
+├───📄 index.html
+
+le fichier 📄 index.html joue un rôle crucial en tant que point d'entrée de notre application web monopage (SPA). Il sert à initialiser l'environnement de l'application et à charger les composants Vue.js qui constituent l'interface utilisateur. Il s'agit d'un fichier HTML standard qui contient la structure de base de la page web, dans lequel notre application Vue.js s'exécute. Le fichier 📄 index.html agit comme le point d'entrée de votre application SPA, initialisant l'environnement, chargeant les composants Vue.js et intégrant les services Firebase.
+
+
+
+
 
 
