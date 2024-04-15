@@ -433,27 +433,27 @@ Le dossier 📁 permissions/ permet de gérer et appliquer des règles de contr�
 Le dossier 📁 router/ est un dossier qui permet de configurer les différentes routes dans le projet. Dans ce dossier, on a le fichier 📄 index.js qui permet d'afficher et les routes utilisables.
 
 ├───📁 stores/  
-│   │   ├───📄 agriculturalLoanForm.store.js
-│   │   ├───📄 auth.store.js
-│   │   ├───📄 farmer.store.js
-│   │   ├───📄 farmergroup.store.js
-│   │   ├───📄 farmerzone.store.js
-│   │   ├───📄 finantial.store.js
-│   │   ├───📄 fullAcess.store.js
-│   │   ├───📄 group.store.js
-│   │   ├───📄 impactanalysis.store.js
-│   │   ├───📄 note.store.js
-│   │   ├───📄 plant.store.js
-│   │   ├───📄 project.store.js
-│   │   ├───📄 recommandation.store.js
-│   │   ├───📄 seed.store.js
-│   │   ├───📄 soilanalysis.store.js
-│   │   ├───📄 statistics.store.js
-│   │   ├───📄 task.store.js
-│   │   ├───📄 taskassignment.store.js
-│   │   ├───📄 user.store.js
-│   │   └───📄 zone.store.js
-
+│   │   ├───📄 agriculturalLoanForm.store.js  
+│   │   ├───📄 auth.store.js  
+│   │   ├───📄 farmer.store.js  
+│   │   ├───📄 farmergroup.store.js  
+│   │   ├───📄 farmerzone.store.js  
+│   │   ├───📄 finantial.store.js  
+│   │   ├───📄 fullAcess.store.js  
+│   │   ├───📄 group.store.js  
+│   │   ├───📄 impactanalysis.store.js  
+│   │   ├───📄 note.store.js  
+│   │   ├───📄 plant.store.js  
+│   │   ├───📄 project.store.js  
+│   │   ├───📄 recommandation.store.js  
+│   │   ├───📄 seed.store.js  
+│   │   ├───📄 soilanalysis.store.js  
+│   │   ├───📄 statistics.store.js  
+│   │   ├───📄 task.store.js  
+│   │   ├───📄 taskassignment.store.js  
+│   │   ├───📄 user.store.js  
+│   │   └───📄 zone.store.js  
+ 
 Le dossier 📁 stores/ est un dossier chargé de contenie les fichiers Vuex store dédié à la gestion des données et de la logique métier.
 
 📄 agriculturalLoanForm.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à l'analyse agropastorale dans le processus de demande de crédit agricole.
@@ -497,7 +497,7 @@ groupes de producteurs.
 
 📄 zone.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux zones.
 
-│   ├───📁 views/
+│   ├───📁 views/  
 │   │   └───📄 AboutView.vue
 
 Le dossier 📁 views est un dossier qui permet de définir les vues de l'application. Dans ce dossier, il y'a un fichier 📄 AboutView.vue qui permet d'implémenter la page About de l'application.
