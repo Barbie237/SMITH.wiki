@@ -109,12 +109,14 @@ Le fichier 📄 package.json joue un rôle crucial dans la gestion des dépendan
 Le fichier 📄 README.md joue un rôle crucial en tant que documentation de base pour votre projet. Il s'agit d'un fichier rédigé au format Markdown qui fournit des informations essentielles sur l'application, son installation, son utilisation et ses fonctionnalités. Il s'agit d'un fichier texte brut utilisant la syntaxe Markdown pour formater le texte, ajouter des titres, des listes, des images et d'autres éléments de mise en forme, Dans notre cas ce fichier représente le fichier 📄 README.md.
 
 ├───📄 static.json
+
 le fichier 📄 static.json est utilisé pour configurer le routage côté client dans un environnement de déploiement Firebase pour notre application Vue.js. Il définit les règles de réécriture d'URL pour diriger les requêtes vers le fichier index.html de notre application. La decomposition des configurations se fait comme suite :  
 * root (chaîne de caractères):Spécifie le répertoire racine de l'application Vue.js compilée à partir de notre code source. Dans notre cas, il est défini sur "dist".
 * clean_urls (booléen):Active la fonctionnalité "URL propres" de Firebase Hosting. Dans notre cas c'est **true**, cela garantit que les URL de notre application ne contiennent pas d'extensions de fichier et ressemblent à des URL traditionnelles basées sur un chemin (par exemple, /).
 * routes (objet):Définit les règles de réécriture d'URL pour le routage côté client. Dans notre cas, il existe une seule règle qui correspond à toutes les URL (/**) et les réécrit vers le fichier index.html.
 
 └───📄 vite.config.js
+
 Le fichier 📄 vite.config.js joue un rôle crucial dans la configuration du processus de développement et de génération de l'application. Il s'agit d'un fichier JavaScript qui utilise l'API de configuration de Vite pour définir des options et des plugins pour personnaliser l'environnement de développement et de génération.
 
 Maintenant, parlons de l'arborescence générale de l'application :
@@ -235,6 +237,7 @@ Maintenant, parlons de l'arborescence générale de l'application :
 └───📄 vite.config.js
 
 ├───📁 .firebase/
+
  Le dossier 📁 .firebase/ est constitué de deux fichiers qui sont des fichiers cache utilisés par Firebase Hosting pour stocker les métadonnées de l'application Vue.js déployée parmi lesquels : 
 * ├───📄 hosting.cHVibGlj.cache : Ce fichier stocke les métadonnées mises en cache pour le répertoire public de votre déploiement Firebase Hosting; Il contient des informations sur les fichiers et les répertoires dans le dossier public, qui est généralement l'endroit où se trouvent les ressources. Il contient des informations sur les fichiers et les répertoires dans le dossier public, qui est généralement l'endroit où se trouvent les ressources compilées de l'application.
 
@@ -242,11 +245,13 @@ Maintenant, parlons de l'arborescence générale de l'application :
 
 ├───📁 .github/
 │   └───📁 workflows/
+
 Le dossier 📁 .github/ contient un autre dossier qui s'appelle 📁 workflows/ qui est un repertoire définissant un workflow GitHub Actions automatisé pour déployer notre application Vue.js sur Firebase Hosting. Ce meme dossier contient ensuite un fichier aui se nomme 📄 firebase-hosting-push.yml
 
 * └───📄 firebase-hosting-push.yml : C'est un fichier qui permet de définir les étapes à suivre pour déployer l'application Vue.js sur Firebase Hosting chaque fois que du code est poussé vers le dépôt GitHub.
 
 ├───📁 .vscode/
+
 Le dossier 📁 .vscode/ est constituée d'un fichier 📄 extensions.json
 * └───📄 extensions.json : Ce fichier JSON stocke des informations sur les extensions Visual Studio Code installées et recommandées pour le projet.
 
@@ -314,5 +319,74 @@ Le repertoire 📁 src/ est constitué de plusieurs dossiers parmi lesquels, le 
 │   │   ├───📄 Tasks.vue
 │   │   ├───📄 TasksAssignments.vue
 │   │   └───📄 users.vue
+
 Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui définissent les composants réutilisables qui constituent l'interface utilisateur de votre application. Il est constitué de :
-📄 AgriculturalLoanForm.vue : est un composant qui
+
+📄 AgriculturalLoanForm.vue : est un composant qui permet d'afficher et gérer l'analyse agro-pastorale. Qui est un processus important dans la demande de crédit agricole par un agriculteur.
+
+
+📄 ChartCredit.vue : est un composant qui permet d'afficher et degérer le diagramme qui permet de repertorier l'ensemble des crédits accordés aux agriculteurs au cours deux dernières années.
+
+📄 ChartFarmerAge.vue : est un composant qui permet d'afficher et degérer le diagramme qui permet de repertorier les différents agriculteurs par tranche d'age(18-25, 26-35, 35+) au cours des deux dernières années.
+
+📄 ChartFarmerAgeFinanced.vue : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution des âges des producteurs financés (%) au cours des deux dernières années.
+
+📄 ChartFarmerGenre.vue : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de genre des producteurs enregistrés (%) au cours des deux dernières années.
+
+📄 ChartFarmerSurvey.vue : est un composant qui permet d'afficher et de gérer le diagramme le Nombre de producteurs enregistrés au cours des deux dernières années.
+
+📄 ChartFinancedSource.vue : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de la source des producteurs financés (%) au cours des deux dernières années.
+
+📄 ChartFinancialFarmer.vue: est un composant qui permet d'afficher et de gérer le diagramme du Nombre de producteurs financés au cours des deux dernières années.
+
+📄 ChartProdFinancedZoneGenre.vue : est un composant qui permet d'afficher et de gérer le diagramme du Nombre de producteurs financés par zone au cours des deux dernières années.
+
+📄 ChartProjectFinanced.vue: est un composant qui permet d'afficher et de gérer le diagramme du Nombre de projets financés au cours des deux dernières années.
+
+📄 ChartSource.vue: est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de la source des prospects (%) au cours des deux dernières années.
+
+📄 ChartWomenFinanced.vue : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de genre des producteurs financés (%) au cours des deux dernières années.
+
+📄 Dashboard.vue : est un composant qui permet d'afficher et de gérer tous ces diagrammes, les statistiques ainsi que la map permettant de localiser tous les projets.
+
+📄 DraftFinancial.vue : est un composant qui permet de générer les liens des formulaires d'analyse agropastoraux et d'afficher les résultats de ces formulaires.
+
+📄 EditProject.vue : est un composant qui permet d'éditer un projet.
+
+📄 EmailVerification.vue : est un composant qui permet d'éffectuer la vérification de l'émail.
+
+📄 Farmer.vue : est un composant qui permet d'afficher et de gérer les producteurs.
+
+📄 FarmerGroup_.vue : est un composant qui permet d'afficher et de gérer les groupes de producteurs.
+
+📄 FarmersGroup.vue : est un composant qui permet d'afficher et de gérer les groupes de producteurs.
+
+📄 FarmersZone.vue : est un composant qui permet d'afficher et de gérer les zones de producteurs.
+
+📄 FinancialInfoResume.vue : est un composant qui permet d'afficher et de gérer les informations finançières des projets.
+
+📄 FinancialRisk.vue : est un composant constitué de plusieurs composants qui permet d'afficher et de gérer les informations de la partie finançière.
+
+📄 ForgotPassword.vue : est un composant qui permet d'afficher et de gérer le processus de changement de mot de passe une fois oublié.
+
+📄 FullAccessRequest.vue : est un composant qui permet d'afficher et de gérer le formulaire qui permet à un user d'acquérir des accès.
+
+📄 Home.vue : est un composant qui permet d'afficher et de gérer le formulaire qui permet les différents projets agricoles (agriculture comme élévage).
+
+📄 LoanDatasInfosResume.vue : est un composant qui permet de recupérer et d'afficher certaines informations cençernant l'analyse agropastorale.
+
+📄 Login.vue : est un composant qui permet d'afficher et de gérer le processus de connexion des utilisateurs dans la plateforme. 
+
+📄 Map_zone_project.vue: est un composant qui permet d'afficher et de gérer la localisation des projets. C'est un composant qui sera ensuite réutilisé dans Dashboard.
+
+📄 NoteForm.vue: est un composant qui permet d'afficher et de gérer l'itinéraire technique d'un projet. Ici une seule tache peut etre crée pour un projet.
+
+📄 Plant.vue : est un composant qui permet d'afficher et de gérer toutes les plantes et les animaux.
+
+📄 ProjectInfoResume.vue : est un composant qui permet d'afficher et de gérer l'itinéraire technique d'un projet. Ici une seule tache peut etre crée pour un projet.
+
+📄 ProjectResume.vue : est un composant qui permet d'afficher et de gérer les information sur le site d'un projet.
+
+📄 Recommandation.vue : est un composant qui permet d'afficher et de gérer les recommendatons.
+
+
