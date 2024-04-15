@@ -49,26 +49,26 @@ Soit l'arborescence principale du projet :
 ├───📄 static.json  
 └───📄 vite.config.js  
 
-├───📁 # **firebase/**  
-Le ## dossier 📁 **.firebase** contient des fichiers cachés pour Firebase Hosting, un service qui permet de déployer et d'héberger notre application Vue.js sur le Web. Ces fichiers de cache utilisés par Firebase Hosting sont des fichiers qui sont générés et utilisés pour améliorer les performances de l'application.
+├───📁 **firebase/**  
+Le dossier 📁 **.firebase** contient des fichiers cachés pour Firebase Hosting, un service qui permet de déployer et d'héberger notre application Vue.js sur le Web. Ces fichiers de cache utilisés par Firebase Hosting sont des fichiers qui sont générés et utilisés pour améliorer les performances de l'application.
 
-├───📁 ##**.github/**
+├───📁 **.github/**
 
 Le dossier 📁 **.github/** contient des fichiers de configuration pour GitHub Actions, une fonctionnalité d'automatisation de workflow intégrée à GitHub. Spécifiquement, le fichier firebase-hosting-push.yml dans le sous-dossier workflows définit un workflow GitHub Actions automatisé pour déployer l'application sur Firebase Hosting.
 
-├───📁 ##**.vscode/**
+├───📁 **.vscode/**
 
 Le dossier 📁 **.vscode/** est un dossier spécial qui contient des fichiers de configuration et d'extensions spécifiques du projet à l'éditeur de code. Ce dossier et son fichier facilitent la gestion des extensions requises et recommandées pour le projet, contribuant ainsi à un environnement de développement cohérent, éfficace et productif.
 
-├───📁 ##**public/**
+├───📁 **public/**
 
 Le dossier 📁 **public/**  joue un rôle crucial dans le déploiement de notre application. Il sert de répertoire racine pour tous les fichiers et ressources statiques qui seront accessibles par les utilisateurs lorsqu'ils visitent le site. Le dossier public contient généralement une arborescence de sous-dossiers et de fichiers organisés de manière logique.
 
-├───📁 ##**src/**
+├───📁 **src/**
 
 Le dossier 📁 **src/** joue un rôle central dans le développement de l'application. Il sert de conteneur pour tous les fichiers source liés au code de l'application. Le dossier 📁 **src/** contient généralement une arborescence de sous-dossiers et de fichiers organisés de manière logique pour refléter la structure modulaire de l'application. les fichiers du dossier 📁 **src/** sont compilés et transformés en code JavaScript et CSS utilisable par le navigateur. Les outils de développement tels que npm ```npm run dev``` surveillent les modifications apportées aux fichiers dans le dossier 📁 **src/** et déclenchent automatiquement une recompilation et un rechargement de l'application pour refléter les changements.
 
-├───📄 ##**.firebaserc**
+├───📄 **.firebaserc**
 
 Le fichier 📄 **.firebaserc** joue un rôle crucial dans la configuration de l'outil de ligne de commande Firebase (Firebase CLI). Il permet de définir des paramètres par défaut pour l'authentification, la sélection de projet et d'autres options CLI. Il s'agit d'un fichier JSON qui contient des paires clé-valeur pour définir les options de configuration CLI.  le fichier 📄 **.firebaserc** est un outil précieux pour simplifier l'utilisation de Firebase CLI dans le projet Firebase, en nous permettant de gérer l'authentification, de définir des paramètres par défaut et d'automatiser des tâches courantes, ce qui nous fait gagner du temps et améliore notre productivité. Dans notre cas, il est juste renseigné le nom du projet sur firebase :
 {
@@ -77,11 +77,11 @@ Le fichier 📄 **.firebaserc** joue un rôle crucial dans la configuration de l
   }
 }
 
-├───📄 ##**.gitignore**
+├───📄 **.gitignore**
 
 Le fichier 📄 **.gitignore** est un fichier de configuration utilisé par Git pour spécifier les fichiers et les répertoires qui doivent être ignorés lors des opérations de suivi et de commit empêchant ainsi leur inclusion dans les commits et les mises à jour du dépôt. Le fichier 📄 **.gitignore** est un fichier important pour maintenir un dépôt Git propre et organisé. C'est un outil éssentiel pour gérer efficacement le suivi des modifications dans notre projet. Dans notre cas nous ignorons certains logs, dossiers et fichiers.
 
-├───📄 ##**firebase.json**
+├───📄 **firebase.json**
 
 Le fichier 📄 **firebase.json** joue un rôle crucial dans la configuration de notre application Firebase. Il contient des informations essentielles sur le projet, telles que les services Firebase activés, les règles de base de données et les paramètres de déploiement. Il s'agit d'un fichier JSON qui contient des paires clé-valeur pour définir les différentes configurations de notre application. Il permet le définir et de gérer les paramètres de configuration de notre application, garantissant une expérience de développement fluide, un déploiement simplifié et une sécurité des données renforcée. Dans notre cas, il est constitué comme suit : 
 ![https://github.com/Barbie237/Barbie237/assets/90659365/99b19c0a-d628-43c1-996a-b2f3a0c7a3a0](FirebaseJson)
@@ -91,30 +91,30 @@ Le fichier 📄 **firebase.json** joue un rôle crucial dans la configuration de
 **ignore** (tableau de chaînes de caractères): Spécifie une liste de fichiers et de modèles à exclure du déploiement. Voici ce qui est exclu dans notre cas: firebase.json, les fichiers cachés, le repertoire 📁 node_modules.
 **rewrites** (tableau d'objets): Définit les règles de réécriture pour le routage dans une application constitué du champ source qui dans notre cas ne correspond à n'importe quel chemin et du champ destination qui en cas de route non correspondante, réécrit la requête vers /index.html. 
 
-├───📄 ##**index.html**
+├───📄 **index.html**
 
 le fichier 📄 **index.html** joue un rôle crucial en tant que point d'entrée de notre application. Il sert à initialiser l'environnement de l'application et à charger les composants Vue.js qui constituent l'interface utilisateur. Il s'agit d'un fichier HTML standard qui contient la structure de base de la page, dans lequel l'application s'exécute. 
 
-├───📄 ##**package-lock.json**
+├───📄 **package-lock.json**
 
 Le fichier 📄 **package-lock.json** joue un rôle crucial dans la gestion des dépendances JavaScript de l'application. Il s'agit d'un fichier généré automatiquement qui contient une arborescence verrouillée des dépendances et de leurs versions exactes, garantissant une reproduction cohérente de l'environnement de développement et de production. Il s'agit d'un fichier JSON qui contient des informations détaillées sur les dépendances du projet, y compris les versions, les liens de téléchargement et les dépendances imbriquées. Il garantit une reproductibilité, une installation cohérente et un verrouillage des versions des dépendances, contribuant ainsi à un développement fluide et à un déploiement fiable de l'application.
 
-├───📄 ##**package.json**
+├───📄 **package.json**
 
 Le fichier 📄 **package.json** joue un rôle crucial dans la gestion des dépendances JavaScript et la définition des métadonnées de l'application. Il s'agit d'un fichier standardisé qui décrit les informations essentielles sur le projet, telles que le nom, la version, les dépendances requises et les scripts de développement. C'est un fichier JSON qui suit une structure définie, comprenant des champs obligatoires et facultatifs. Le fichier 📄 **package.json** fournit une description claire de l'application, gère les dépendances JavaScript  et automatise les tâches de développement, contribuant ainsi à un développement efficace et à une maintenance simplifiée du projet. Le fichier 📄 **package.json** répertorie les dépendances déclarées par le projet, tandis que le fichier 📄 **package-lock.json** enregistre les versions exactes résolues pour toutes ces dépendances et leurs dépendances imbriquées.
 
-├───📄 ##**README.md**
+├───📄 **README.md**
 
 Le fichier 📄 **README.md** joue un rôle crucial en tant que documentation de base pour le projet. Il s'agit d'un fichier rédigé au format Markdown qui fournit des informations essentielles sur l'application, son installation, son utilisation et ses fonctionnalités. Il s'agit d'un fichier texte brut utilisant la syntaxe Markdown pour formater le texte, ajouter des titres, des listes, des images et d'autres éléments de mise en forme, Dans notre cas, ce fichier représente le fichier 📄 **README.md**.
 
-├───📄 ##**static.json**
+├───📄 **static.json**
 
 le fichier 📄 **static.json** est utilisé pour configurer le routage dans un environnement de déploiement Firebase. Il définit les règles de réécriture d'URL pour diriger les requêtes vers le fichier index.html de l'application. La decomposition des configurations se fait comme suite :  
 * **root** (chaîne de caractères):Spécifie le répertoire racine de l'application compilée à partir de notre code source. Dans notre cas, il est défini sur "dist".
 * **clean_urls** (booléen):Active la fonctionnalité "URL propres" de Firebase Hosting. Dans notre cas c'est **true**, cela garantit que les URL de notre application ne contiennent pas d'extensions de fichiers et ressemblent à des URL traditionnelles basées sur un chemin (par exemple, /).
 * **routes** (objet):Définit les règles de réécriture d'URL pour le routage côté client. Dans notre cas, il existe une seule règle qui correspond à toutes les URL (/**) et les réécrit vers le fichier index.html.
 
-└───📄 ##**vite.config.js**
+└───📄 **vite.config.js**
 
 Le fichier 📄 **vite.config.js** joue un rôle crucial dans la configuration du processus de développement et de génération de l'application. Il s'agit d'un fichier JavaScript qui utilise l'API de configuration de Vite pour définir des options et des plugins pour personnaliser l'environnement de développement et de génération.
 
