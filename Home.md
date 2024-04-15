@@ -389,4 +389,16 @@ Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui d�
 
 📄 Recommandation.vue : est un composant qui permet d'afficher et de gérer les recommendatons.
 
+📄 Signup.vue : est un composant qui permet d'afficher et de gérer le processus de création des comptes des nouveaux utilisateurs dans la plateforme.
+
+📄 SoilAnalysis.vue : est un composant qui permet d'afficher et de gérer l'analyse des sols.
+
+📄 Statistics.vue : est un composant qui permet d'afficher et de gérer les statistiques concernant les plantes.
+
+📄 Tasks.vue : est un composant qui permet d'afficher et de gérer les différentes taches concernant les spéculations.
+
+📄 TasksAssignments.vue : est un composant qui permet d'afficher et de gérer les différentes taches assignées à desagents conernant des projets spécifiques.
+
+📄 users.vue : est un composant qui permet d'afficher et de gérer les différents utilisateurs et leurs droits de la plateforme.
+
 
