@@ -236,29 +236,29 @@ Maintenant, parlons de l'arborescence générale de l'application :
 └───📄 vite.config.js  
 
 ├───📁 ##**.firebase/**  
- Le dossier 📁 .firebase/ est constitué de deux fichiers qui sont des fichiers cache utilisés par Firebase Hosting pour stocker les métadonnées de l'application Vue.js déployée parmi lesquels : 
-* ├───📄 hosting.cHVibGlj.cache : Ce fichier stocke les métadonnées mises en cache pour le répertoire public de votre déploiement Firebase Hosting; Il contient des informations sur les fichiers et les répertoires dans le dossier public, qui est généralement l'endroit où se trouvent les ressources. Il contient des informations sur les fichiers et les répertoires dans le dossier public, qui est généralement l'endroit où se trouvent les ressources compilées de l'application.
+ Le dossier 📁 .firebase/ est constitué de deux fichiers qui sont des fichiers cachés utilisés par Firebase Hosting pour stocker les métadonnées de l'application déployée parmi lesquels : 
+* ├───📄 **hosting.cHVibGlj.cache** : Ce fichier stocke les métadonnées mises en cache pour le répertoire public de votre déploiement Firebase Hosting; Il contient des informations sur les fichiers et les répertoires dans le dossier **public**, qui est généralement l'endroit où se trouvent les ressources. Il contient des informations sur les fichiers et les répertoires dans le dossier public, qui est généralement l'endroit où se trouvent les ressources compilées de l'application.
 
-* └───📄 hosting.ZGlzdA.cache : Ce fichier stocke les métadonnées mises en cache pour le répertoire de distribution de notre déploiement Firebase Hosting. Il contient des informations sur les fichiers et les répertoires dans le dossier **dist**, qui est généralement l'endroit où se trouvent les fichiers de construction prêts à la production de l'application
+* └───📄 **hosting.ZGlzdA.cache** : Ce fichier stocke les métadonnées mises en cache pour le répertoire de distribution de notre déploiement Firebase Hosting. Il contient des informations sur les fichiers et les répertoires dans le dossier **dist**, qui est généralement l'endroit où se trouvent les fichiers de construction prêts à la production de l'application.
 
-├───📁 .github/  
-│   └───📁 workflows/
+├───📁 **.github/ ** 
+│   └───📁 **workflows/**
 
-Le dossier 📁 .github/ contient un autre dossier qui s'appelle 📁 workflows/ qui est un repertoire définissant un workflow GitHub Actions automatisé pour déployer notre application Vue.js sur Firebase Hosting. Ce meme dossier contient ensuite un fichier aui se nomme 📄 firebase-hosting-push.yml
+Le dossier 📁 **.github/** contient un autre dossier qui s'appelle 📁 **workflows/** qui est un repertoire définissant un workflow GitHub Actions automatisé pour déployer l'application sur Firebase Hosting. Ce même dossier contient ensuite un fichier qui se nomme 📄 **firebase-hosting-push.yml**
 
-* └───📄 firebase-hosting-push.yml : C'est un fichier qui permet de définir les étapes à suivre pour déployer l'application Vue.js sur Firebase Hosting chaque fois que du code est poussé vers le dépôt GitHub.
+* └───📄 **firebase-hosting-push.yml** : C'est un fichier qui permet de définir les étapes à suivre pour déployer l'application Vue.js sur Firebase Hosting chaque fois que du code est poussé vers le dépôt GitHub.
 
-├───📁 .vscode/
+├───📁 **.vscode/**
 
-Le dossier 📁 .vscode/ est constituée d'un fichier 📄 extensions.json
-* └───📄 extensions.json : Ce fichier JSON stocke des informations sur les extensions Visual Studio Code installées et recommandées pour le projet.
+Le dossier 📁 **.vscode/** est constitué d'un fichier 📄 **extensions.json**
+* └───📄 **extensions.json** : Ce fichier JSON stocke des informations sur les extensions Visual Studio Code installées et recommandées pour le projet.
 
-├───📁 public/  
-│   └───📁 img/  
-│       ├───📄 frenchFlag.png  
-│       └───📄 ukFlag.png
+├───📁 **public/**  
+│   └───📁 **img/**  
+│       ├───📄 **frenchFlag.png  **
+│       └───📄 **ukFlag.png**
 
-Le dossier 📁 public/ est constitué d'un dossier 📁 img/ qui contient deux images : frenchFlag.png et ukFlag.png. Ces deux images sont visibles sur la navbar et permettent aux utilisateurs de changer la langue.
+Le dossier 📁 **public/** est constitué d'un dossier 📁 **img/** qui contient deux images : **frenchFlag.png** et **ukFlag.png**. Ces deux images sont visibles dans l'application et permettent aux utilisateurs de changer la langue.
 
 ├───📁 src/  
 │   ├───📁 assets/  
@@ -271,10 +271,10 @@ Le dossier 📁 public/ est constitué d'un dossier 📁 img/ qui contient deux 
 │   │   ├───📄 base.css  
 │   │   └───📄 logo.svg  
 
-Le repertoire 📁 src/ est constitué de plusieurs dossiers parmi lesquels, le dossier 📁 assets/, qui lui à son tour est constitué de deux sous-dossiers : 📁 css/ et 📁 images/
-* Le dossier📁 css/ est composé de deux fichier css: dashboard.css et main.css. Ces fichiers Contrôlent l'apparence visuelle des composants, en définissant les styles pour les éléments HTML.
-* Le dossier 📁 images/ est constitué de deux images icon3.jpeg et logo.png. Ces images sont considérées comme des images statiques utilisées dans l'application. Ces deux images sont visibles dans notre navbar.
-* Les fichiers 📄 base.css et 📄 logo.svg sont deux fichiers statiques de l'app.
+Le repertoire 📁 **src/** est constitué de plusieurs dossiers parmi lesquels, le dossier 📁 assets/, qui lui à son tour est constitué de deux sous-dossiers : 📁 **css/** et 📁 **images/**
+* Le dossier📁 **css/** est composé de deux fichier css: dashboard.css et main.css. Ces fichiers Contrôlent l'apparence visuelle des composants, en définissant les styles pour les éléments HTML.
+* Le dossier 📁 **images/** est constitué de deux images icon3.jpeg et logo.png. Ces images sont considérées comme des images statiques utilisées dans l'application. 
+* Les fichiers 📄 **base.css** et 📄 **logo.svg** sont deux fichiers statiques de l'app.
 
 ├───📁 components/  
 │   │   ├───📄 AgriculturalLoanForm.vue  
@@ -318,93 +318,93 @@ Le repertoire 📁 src/ est constitué de plusieurs dossiers parmi lesquels, le 
 │   │   ├───📄 TasksAssignments.vue  
 │   │   └───📄 users.vue  
 
-Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui définissent les composants réutilisables qui constituent l'interface utilisateur de votre application. Il est constitué de :
+Dans le fichier 📁 **src**, nous avons un composant appelé 📁 **components** qui définissent les composants réutilisables qui constituent l'interface utilisateur de votre application. Il est constitué de :
 
-📄 AgriculturalLoanForm.vue : est un composant qui permet d'afficher et gérer l'analyse agro-pastorale. Qui est un processus important dans la demande de crédit agricole par un agriculteur.
+📄 **AgriculturalLoanForm.vue** : est un composant qui permet d'afficher et gérer l'analyse agro-pastorale, qui est un processus important dans la demande de crédit agricole par un agriculteur.
 
-📄 ChartCredit.vue : est un composant qui permet d'afficher et degérer le diagramme qui permet de repertorier l'ensemble des crédits accordés aux agriculteurs au cours deux dernières années.
+📄 **ChartCredit.vue** : est un composant qui permet d'afficher et de gérer le diagramme qui permet de repertorier l'ensemble des crédits accordés aux agriculteurs au cours deux dernières années.
 
-📄 ChartFarmerAge.vue : est un composant qui permet d'afficher et degérer le diagramme qui permet de repertorier les différents agriculteurs par tranche d'age(18-25, 26-35, 35+) au cours des deux dernières années.
+📄 **ChartFarmerAge.vue** : est un composant qui permet d'afficher et de gérer le diagramme qui permet de repertorier les différents agriculteurs par tranche d'age(18-25, 26-35, 35+) au cours des deux dernières années.
 
-📄 ChartFarmerAgeFinanced.vue : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution des âges des producteurs financés (%) au cours des deux dernières années.
+📄 **ChartFarmerAgeFinanced.vue** : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution des âges des producteurs financés (%) au cours des deux dernières années.
 
-📄 ChartFarmerGenre.vue : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de genre des producteurs enregistrés (%) au cours des deux dernières années.
+📄 **ChartFarmerGenre.vue** : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de genre des producteurs enregistrés (%) au cours des deux dernières années.
 
-📄 ChartFarmerSurvey.vue : est un composant qui permet d'afficher et de gérer le diagramme le Nombre de producteurs enregistrés au cours des deux dernières années.
+📄 **ChartFarmerSurvey.vue** : est un composant qui permet d'afficher et de gérer le diagramme le Nombre de producteurs enregistrés au cours des deux dernières années.
 
-📄 ChartFinancedSource.vue : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de la source des producteurs financés (%) au cours des deux dernières années.
+📄 **ChartFinancedSource.vue** : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de la source des producteurs financés (%) au cours des deux dernières années.
 
-📄 ChartFinancialFarmer.vue: est un composant qui permet d'afficher et de gérer le diagramme du Nombre de producteurs financés au cours des deux dernières années.
+📄 **ChartFinancialFarmer.vue**: est un composant qui permet d'afficher et de gérer le diagramme du Nombre de producteurs financés au cours des deux dernières années.
 
-📄 ChartProdFinancedZoneGenre.vue : est un composant qui permet d'afficher et de gérer le diagramme du Nombre de producteurs financés par zone au cours des deux dernières années.
+📄 **ChartProdFinancedZoneGenre.vue** : est un composant qui permet d'afficher et de gérer le diagramme du Nombre de producteurs financés par zone au cours des deux dernières années.
 
-📄 ChartProjectFinanced.vue: est un composant qui permet d'afficher et de gérer le diagramme du Nombre de projets financés au cours des deux dernières années.
+📄 **ChartProjectFinanced.vue**: est un composant qui permet d'afficher et de gérer le diagramme du Nombre de projets financés au cours des deux dernières années.
 
-📄 ChartSource.vue: est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de la source des prospects (%) au cours des deux dernières années.
+📄 **ChartSource.vue**: est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de la source des prospects (%) au cours des deux dernières années.
 
-📄 ChartWomenFinanced.vue : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de genre des producteurs financés (%) au cours des deux dernières années.
+📄 **ChartWomenFinanced.vue** : est un composant qui permet d'afficher et de gérer le diagramme de la Distribution de genre des producteurs financés (%) au cours des deux dernières années.
 
-📄 Dashboard.vue : est un composant qui permet d'afficher et de gérer tous ces diagrammes, les statistiques ainsi que la map permettant de localiser tous les projets.
+📄 **Dashboard.vue** : est un composant qui permet d'afficher et de gérer tous ces diagrammes, les statistiques ainsi que la map permettant de localiser tous les projets.
 
-📄 DraftFinancial.vue : est un composant qui permet de générer les liens des formulaires d'analyse agropastoraux et d'afficher les résultats de ces formulaires.
+📄 **DraftFinancial.vue** : est un composant qui permet de générer les liens des formulaires d'analyse agropastoraux et d'afficher les résultats de ces formulaires.
 
-📄 EditProject.vue : est un composant qui permet d'éditer un projet.
+📄 **EditProject.vue** : est un composant qui permet d'éditer un projet.
 
-📄 EmailVerification.vue : est un composant qui permet d'éffectuer la vérification de l'émail.
+📄 **EmailVerification.vue** : est un composant qui permet d'éffectuer la vérification de l'émail.
 
-📄 Farmer.vue : est un composant qui permet d'afficher et de gérer les producteurs.
+📄 **Farmer.vue** : est un composant qui permet d'afficher et de gérer les producteurs.
 
-📄 FarmerGroup_.vue : est un composant qui permet d'afficher et de gérer les groupes de producteurs.
+📄 **FarmerGroup_.vue** : est un composant qui permet d'afficher et de gérer les groupes de producteurs.
 
-📄 FarmersGroup.vue : est un composant qui permet d'afficher et de gérer les groupes de producteurs.
+📄 **FarmersGroup.vue** : est un composant qui permet d'afficher et de gérer les groupes de producteurs.
 
-📄 FarmersZone.vue : est un composant qui permet d'afficher et de gérer les zones de producteurs.
+📄 **FarmersZone.vue **: est un composant qui permet d'afficher et de gérer les zones de producteurs.
 
-📄 FinancialInfoResume.vue : est un composant qui permet d'afficher et de gérer les informations finançières des projets.
+📄 **FinancialInfoResume.vue** : est un composant qui permet d'afficher et de gérer les informations finançières des projets.
 
-📄 FinancialRisk.vue : est un composant constitué de plusieurs composants qui permet d'afficher et de gérer les informations de la partie finançière.
+📄 **FinancialRisk.vue** : est un composant constitué de plusieurs composants qui permet d'afficher et de gérer les informations de la partie finançière.
 
-📄 ForgotPassword.vue : est un composant qui permet d'afficher et de gérer le processus de changement de mot de passe une fois oublié.
+📄 **ForgotPassword.vue** : est un composant qui permet d'afficher et de gérer le processus de changement de mot de passe une fois oublié.
 
-📄 FullAccessRequest.vue : est un composant qui permet d'afficher et de gérer le formulaire qui permet à un user d'acquérir des accès.
+📄 **FullAccessRequest.vue** : est un composant qui permet d'afficher et de gérer le formulaire qui permet à un user d'acquérir des accès.
 
-📄 Home.vue : est un composant qui permet d'afficher et de gérer le formulaire qui permet les différents projets agricoles (agriculture comme élévage).
+📄 **Home.vue** : est un composant qui permet d'afficher et de gérer le formulaire qui permet les différents projets agricoles (agriculture comme élévage).
 
-📄 LoanDatasInfosResume.vue : est un composant qui permet de recupérer et d'afficher certaines informations cençernant l'analyse agropastorale.
+📄 **LoanDatasInfosResume.vue** : est un composant qui permet de recupérer et d'afficher certaines informations conçernant le formulaire d'analyse agropastorale.
 
-📄 Login.vue : est un composant qui permet d'afficher et de gérer le processus de connexion des utilisateurs dans la plateforme. 
+📄 **Login.vue** : est un composant qui permet d'afficher et de gérer le processus de connexion des utilisateurs dans la plateforme. 
 
-📄 Map_zone_project.vue: est un composant qui permet d'afficher et de gérer la localisation des projets. C'est un composant qui sera ensuite réutilisé dans Dashboard.
+📄 **Map_zone_project.vue**: est un composant qui permet d'afficher et de gérer la localisation des projets. C'est un composant qui sera ensuite réutilisé dans Dashboard.
 
-📄 NoteForm.vue: est un composant qui permet d'afficher et de gérer l'itinéraire technique d'un projet. Ici une seule tache peut etre crée pour un projet.
+📄 **NoteForm.vue**: est un composant qui permet d'afficher et de gérer l'itinéraire technique d'un projet. Ici une seule tache peut etre crée pour un projet.
 
-📄 Plant.vue : est un composant qui permet d'afficher et de gérer toutes les plantes et les animaux.
+📄 **Plant.vue** : est un composant qui permet d'afficher et de gérer toutes les plantes et les animaux.
 
-📄 ProjectInfoResume.vue : est un composant qui permet d'afficher et de gérer l'itinéraire technique d'un projet. Ici une seule tache peut etre crée pour un projet.
+📄 **ProjectInfoResume.vue** : est un composant qui permet d'afficher et de gérer l'itinéraire technique d'un projet. Ici une seule tâche peut être crée pour un projet.
 
-📄 ProjectResume.vue : est un composant qui permet d'afficher et de gérer les information sur le site d'un projet.
+📄 **ProjectResume.vue** : est un composant qui permet d'afficher et de gérer les informations sur le site d'un projet.
 
-📄 Recommandation.vue : est un composant qui permet d'afficher et de gérer les recommendatons.
+📄 **Recommandation.vue** : est un composant qui permet d'afficher et de gérer les recommendatons.
 
-📄 Signup.vue : est un composant qui permet d'afficher et de gérer le processus de création des comptes des nouveaux utilisateurs dans la plateforme.
+📄 **Signup.vue** : est un composant qui permet d'afficher et de gérer le processus de création des comptes des nouveaux utilisateurs dans la plateforme.
 
-📄 SoilAnalysis.vue : est un composant qui permet d'afficher et de gérer l'analyse des sols.
+📄 **SoilAnalysis.vue** : est un composant qui permet d'afficher et de gérer l'analyse des sols.
 
-📄 Statistics.vue : est un composant qui permet d'afficher et de gérer les statistiques concernant les spéculations.
+📄 **Statistics.vue** : est un composant qui permet d'afficher et de gérer les statistiques concernant les spéculations.
 
-📄 Tasks.vue : est un composant qui permet d'afficher et de gérer les différentes taches concernant les spéculations.
+📄 **Tasks.vue** : est un composant qui permet d'afficher et de gérer les différentes tâches concernant les spéculations.
 
-📄 TasksAssignments.vue : est un composant qui permet d'afficher et de gérer les différentes taches assignées à desagents conernant des projets spécifiques.
+📄 **TasksAssignments.vue** : est un composant qui permet d'afficher et de gérer les différentes tâches assignées à des agents conçernant des projets spécifiques.
 
-📄 users.vue : est un composant qui permet d'afficher et de gérer les différents utilisateurs et leurs droits de la plateforme.
+📄 users.vue : est un composant qui permet d'afficher et de gérer les différents utilisateurs et leurs droits sur la plateforme.
 
 │   ├───📁 config/  
 │   │   ├───📄 apikey.js  
 │   │   └───📄 config.js  
 
-A coté du dossier 📁 components, nous avons aussi le dossier 📁 config/ qui est utilisé pour stocker des configurations spécifiques à l'application, en les séparant du code source principal. Dans ce dossierm nous avons deux fichiers : 
-* 📄 apikey.js : qui continet des informations sensibles liées à la clé d'API Firebase.
-* 📄 config.js : stocke diverses configurations générales de l'application conçernant les types d'utilisateurs.
+A coté du dossier 📁 **components**, nous avons aussi le dossier 📁 **config/** qui est utilisé pour stocker des configurations spécifiques à l'application, en les séparant du code source principal. Dans ce dossier nous avons deux fichiers : 
+* 📄 **apikey.js** : qui continet des informations sensibles liées à la clé d'API Firebase.
+* 📄 **config.js** : stocke diverses configurations générales de l'application conçernant les types d'utilisateurs.
 
 ├───📁 Icons/  
 │   │   ├───📄 croix-plus.png  
@@ -414,23 +414,23 @@ A coté du dossier 📁 components, nous avons aussi le dossier 📁 config/ qui
 │   │   └───📄 sack-dollar-solid.svg  
 │  
 
-Ensuite, nous avons le dossier 📁 Icons/ qui permet de stocker les différentes icones, qui seront utilisés dans les composants constituées de : croix-plus.png, edit.svg, eft-arrow-square-svgrepo-com.svg et sack-dollar-solid.svg.
+Ensuite, nous avons le dossier 📁 **Icons/** qui permet de stocker les différentes icones, qui seront utilisés dans les composants. Il est constitué de : **croix-plus.png**, **edit.svg**, **eft-arrow-square-svgrepo-com.svg** et **sack-dollar-solid.svg**.
 
 │   ├───📁 img/  
 │   │   ├───📄 frenchFlag.png  
 │   │   └───📄 ukFlag.png  
 
-Le dossier 📁 img/ est constitué de deux images permi lesquelles : frenchFlag.png, ukFlag.png. Ces images sont ensuite utilisées dans App.vue.
+Le dossier 📁 **img/** est constitué de deux images parmi lesquelles : **frenchFlag.png**, **ukFlag.png**. Ces images sont ensuite utilisées dans App.vue.
 
 │   ├───📁 permissions/  
 │   │   └───📄 permissions.js 
 
-Le dossier 📁 permissions/ permet de gérer et appliquer des règles de contrôle d'accès. Dans ce dossier, nous avons un fichier nommé 📄 permissions.js permettant d'attribuer Différentes permissions aux différents types d'utilisateurs : SUPERADMIN, ADMIN, SUPERVISOR, FINANCIAL_ANALYST, DEMO_USER, DEMO_USER_FINANCIAL_ANALYST, FIELD_AGENT.
+Le dossier 📁 **permissions/** permet de gérer et appliquer des règles de contrôle d'accès. Dans ce dossier, nous avons un fichier nommé 📄 **permissions.js** permettant d'attribuer Différentes permissions aux différents types d'utilisateurs : **SUPERADMIN**, **ADMIN**, **SUPERVISOR**, **FINANCIAL_ANALYST**, **DEMO_USER**, **DEMO_USER_FINANCIAL_ANALYST**, **FIELD_AGENT**.
  
 │   ├───📁 router/  
 │   │   └───📄 index.js  
 
-Le dossier 📁 router/ est un dossier qui permet de configurer les différentes routes dans le projet. Dans ce dossier, on a le fichier 📄 index.js qui permet d'afficher et les routes utilisables.
+Le dossier 📁 **router/** est un dossier qui permet de configurer les différentes routes dans le projet. Dans ce dossier, on a le fichier 📄 **index.js** qui permet d'afficher et les routes utilisables.
 
 ├───📁 stores/  
 │   │   ├───📄 agriculturalLoanForm.store.js  
@@ -454,61 +454,60 @@ Le dossier 📁 router/ est un dossier qui permet de configurer les différentes
 │   │   ├───📄 user.store.js  
 │   │   └───📄 zone.store.js  
  
-Le dossier 📁 stores/ est un dossier chargé de contenie les fichiers Vuex store dédié à la gestion des données et de la logique métier.
+Le dossier 📁 **stores/** est un dossier chargé de contenir les fichiers Vuex store dédiés à la gestion des données et de la logique métier.
 
-📄 agriculturalLoanForm.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à l'analyse agropastorale dans le processus de demande de crédit agricole.
+📄 **agriculturalLoanForm.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée au formulaire de l'analyse agropastorale dans le processus de demande de crédit agricole.
 
-📄 auth.store.js :  est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à la connexion et la deconnexion des utilisateurs.
+📄 **auth.store.js** :  est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à la connexion et la deconnexion des utilisateurs.
 
-📄 farmer.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux producteurs.
+📄 **farmer.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux producteurs.
 
-📄 farmergroup.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux groupes de producteurs.
+📄 **farmergroup.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux groupes de producteurs.
 
-📄 farmerzone.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux zones de producteurs.
+📄 **farmerzone.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux zones de producteurs.
 
-📄 finantial.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux informations finançières des projets.
+📄 **finantial.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux informations finançières des projets.
 
-📄 fullAcess.store.js: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée  aux attributions des accès/permissions des users.
+📄 **fullAcess.store.js**: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée  aux attributions des droits d'accès/permissions des utilisateurs.
 
-📄 group.store.js: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux groupes de producteurs.
-groupes de producteurs.
+📄 **group.store.js**: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux groupes de producteurs.
 
-📄 impactanalysis.store.js: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à la mesure de l’impact positif que l’entreprise a sur ses producteurs.
+📄 **impactanalysis.store.js**: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à la mesure de l’impact positif que l’entreprise a sur ses producteurs.
 
-📄 note.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux notes contenues dans l'itinéraire technique d'un projet.
+📄 **note.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux notes faisant partie de l'itinéraire technique d'un projet.
 
-📄 plant.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux spéculations (plantes et animax).
+📄 **plant.store.js **: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux spéculations (plantes et animax).
 
-📄 project.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux projets.
+📄 **project.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux projets.
 
-📄 recommandation.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux recommendations données pour une spéculation spécifique.
+📄 **recommandation.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux recommendations données pour une spéculation spécifique.
 
-📄 seed.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux variétés des  mesurer  mesurer  mesurer spéculations(améliorées, locales, hybrides).
+📄 **seed.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux variétés(améliorées, locales, hybrides).
 
-📄 soilanalysis.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux analyses des sols.
+📄 **soilanalysis.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux analyses des sols.
 
-📄 statistics.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier lié aux statistiques des spéculations.
+📄 **statistics.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier lié aux statistiques des spéculations.
 
-📄 task.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux taches des spéculations.
+📄 **task.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux tâches des spéculations.
 
-📄 taskassignment.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier lié aux taches des spéculations.
+📄 **taskassignment.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier lié aux tâches assignées aux agents.
 
-📄 user.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux utilisateurs.
+📄 **user.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux utilisateurs.
 
-📄 zone.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux zones.
+📄 **zone.store.js** : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux zones.
 
-│   ├───📁 views/  
-│   │   └───📄 AboutView.vue
+│   ├───📁 **views/**  
+│   │   └───📄 **AboutView.vue**
 
-Le dossier 📁 views est un dossier qui permet de définir les vues de l'application. Dans ce dossier, il y'a un fichier 📄 AboutView.vue qui permet d'implémenter la page About de l'application.
+Le dossier 📁 **views** est un dossier qui permet de définir les vues de l'application. Dans ce dossier, il y'a un fichier 📄 AboutView.vue qui permet d'implémenter la page About de l'application.
 
-├───📄 App.vue
+├───📄 **App.vue**
 
-Le fichier 📄 App.vue représente le composant racine de l'application. C'est là où est implémenté la navbar de l'application.
+Le fichier 📄 **App.vue** représente le composant racine de l'application. C'est là où est implémenté la navbar de l'application.
 
-├───📄 main.js
+├───📄 **main.js**
 
-Le fichier 📄 main.js joue un rôle crucial en tant que point d'entrée principal de l'application. Il orchestre le démarrage, la configuration et l'initialisation des différentes composantes essentielles au bon fonctionnement de l'application.
+Le fichier 📄 **main.js** joue un rôle crucial en tant que point d'entrée principal de l'application. Il orchestre le démarrage, la configuration et l'initialisation des différentes composantes essentielles au bon fonctionnement de l'application.
 
-├───📄 translate.js
-Le fichier 📄 translate.js permet de traduire entièrement l'App.
+├───📄 **translate.js**
+Le fichier 📄 **translate.js** permet de traduire entièrement l'App.
