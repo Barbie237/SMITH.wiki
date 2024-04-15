@@ -84,7 +84,7 @@ Le fichier 📄 **.gitignore** est un fichier de configuration utilisé par Git 
 ├───📄 **firebase.json**
 
 Le fichier 📄 **firebase.json** joue un rôle crucial dans la configuration de notre application Firebase. Il contient des informations essentielles sur le projet, telles que les services Firebase activés, les règles de base de données et les paramètres de déploiement. Il s'agit d'un fichier JSON qui contient des paires clé-valeur pour définir les différentes configurations de notre application. Il permet le définir et de gérer les paramètres de configuration de notre application, garantissant une expérience de développement fluide, un déploiement simplifié et une sécurité des données renforcée. Dans notre cas, il est constitué comme suit : 
-![https://github.com/Barbie237/Barbie237/assets/90659365/99b19c0a-d628-43c1-996a-b2f3a0c7a3a0](FirebaseJson)
+![FirebaseJson](https://github.com/Barbie237/Barbie237/assets/90659365/d84babe6-adb8-4332-981e-54ff13956853)
 
 **hosting**: Ce bloc de clés définit les paramètres liés à l'hébergement Firebase.
 **public** (chaîne de caractères): Définit le répertoire contenant les fichiers statiques de l'application Vue.js à déployer (par exemple, HTML, CSS, JavaScript). Dans notre cas, il est défini sur "dist";
