@@ -34,20 +34,49 @@ npm run build
 ***
 Soit l'arborescence principale du projet :
 
-├── 📁 .firebase/
-├── 📁 .github/
-├── 📁 .vscode/
-├── 📁 public/
-├── 📁 src/
-├── 📄 .firebaserc
-├── 📄 .gitignore
-├── 📄 firebase.json
-├── 📄 index.html
-├── 📄 package-lock.json
-├── 📄 package.json
-├── 📄 README.md
-├── 📄 static.json
-└── 📄 vite.config.js
+├───📁 .firebase/
+│   ├───📄 hosting.cHVibGlj.cache
+│   └───📄 hosting.ZGlzdA.cache
+├───📁 .github/
+│   └───📁 workflows/
+│       └───...
+├───📁 .vscode/
+│   └───📄 extensions.json
+├───📁 public/
+│   └───📁 img/
+│       └───...
+├───📁 src/
+│   ├───📁 assets/
+│   │   └───...
+│   ├───📁 components/
+│   │   └───...
+│   ├───📁 config/
+│   │   └───...
+│   ├───📁 Icons/
+│   │   └───...
+│   ├───📁 img/
+│   │   └───...
+│   ├───📁 permissions/
+│   │   └───...
+│   ├───📁 router/
+│   │   └───...
+│   ├───📁 stores/
+│   │   └───...
+│   ├───📁 views/
+│   │   └───...
+│   ├───📄 App.vue
+│   ├───📄 main.js
+│   └───📄 translate.js
+├───📄 .firebaserc
+├───📄 .gitignore
+├───📄 firebase.json
+├───📄 index.html
+├───📄 package-lock.json
+├───📄 package.json
+├───📄 README.md
+├───📄 static.json
+└───📄 vite.config.js
+
 
 
 Le dossier 📁 .firebase contient des fichiers cachés pour Firebase Hosting, un service qui vous permet de déployer et d'héberger votre application Vue.js sur le Web. Ces fichiers de cache utilisés par Firebase Hosting sont des fichiers qui sont générés et utilisés pour améliorer les performances de votre application web.
