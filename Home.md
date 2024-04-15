@@ -302,21 +302,21 @@ Le repertoire 📁 src/ est constitué de plusieurs dossiers parmi lesquels, le 
 │   │   ├───📄 ForgotPassword.vue  
 │   │   ├───📄 FullAccessRequest.vue  
 │   │   ├───📄 Home.vue  
-│   │   ├───📄 LoanDatasInfosResume.vue
-│   │   ├───📄 Login.vue
-│   │   ├───📄 Map_zone_project.vue
-│   │   ├───📄 NoteForm.vue
-│   │   ├───📄 Plant.vue
-│   │   ├───📄 ProjectDetail.vue
-│   │   ├───📄 ProjectInfoResume.vue
-│   │   ├───📄 ProjectResume.vue
-│   │   ├───📄 Recommandation.vue
-│   │   ├───📄 Signup.vue
-│   │   ├───📄 SoilAnalysis.vue
-│   │   ├───📄 Statistics.vue
-│   │   ├───📄 Tasks.vue
-│   │   ├───📄 TasksAssignments.vue
-│   │   └───📄 users.vue
+│   │   ├───📄 LoanDatasInfosResume.vue  
+│   │   ├───📄 Login.vue  
+│   │   ├───📄 Map_zone_project.vue  
+│   │   ├───📄 NoteForm.vue  
+│   │   ├───📄 Plant.vue  
+│   │   ├───📄 ProjectDetail.vue  
+│   │   ├───📄 ProjectInfoResume.vue  
+│   │   ├───📄 ProjectResume.vue  
+│   │   ├───📄 Recommandation.vue  
+│   │   ├───📄 Signup.vue  
+│   │   ├───📄 SoilAnalysis.vue  
+│   │   ├───📄 Statistics.vue  
+│   │   ├───📄 Tasks.vue  
+│   │   ├───📄 TasksAssignments.vue  
+│   │   └───📄 users.vue  
 
 Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui définissent les composants réutilisables qui constituent l'interface utilisateur de votre application. Il est constitué de :
 
