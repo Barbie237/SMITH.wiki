@@ -322,7 +322,6 @@ Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui d�
 
 📄 AgriculturalLoanForm.vue : est un composant qui permet d'afficher et gérer l'analyse agro-pastorale. Qui est un processus important dans la demande de crédit agricole par un agriculteur.
 
-
 📄 ChartCredit.vue : est un composant qui permet d'afficher et degérer le diagramme qui permet de repertorier l'ensemble des crédits accordés aux agriculteurs au cours deux dernières années.
 
 📄 ChartFarmerAge.vue : est un composant qui permet d'afficher et degérer le diagramme qui permet de repertorier les différents agriculteurs par tranche d'age(18-25, 26-35, 35+) au cours des deux dernières années.
@@ -399,41 +398,41 @@ Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui d�
 
 📄 users.vue : est un composant qui permet d'afficher et de gérer les différents utilisateurs et leurs droits de la plateforme.
 
-│   ├───📁 config/
-│   │   ├───📄 apikey.js
-│   │   └───📄 config.js
+│   ├───📁 config/  
+│   │   ├───📄 apikey.js  
+│   │   └───📄 config.js  
 
 A coté du dossier 📁 components, nous avons aussi le dossier 📁 config/ qui est utilisé pour stocker des configurations spécifiques à l'application, en les séparant du code source principal. Dans ce dossierm nous avons deux fichiers : 
 * 📄 apikey.js : qui continet des informations sensibles liées à la clé d'API Firebase.
 * 📄 config.js : stocke diverses configurations générales de l'application conçernant les types d'utilisateurs.
 
-├───📁 Icons/
-│   │   ├───📄 croix-plus.png
-│   │   ├───📄 edit.svg
-│   │   ├───📄 left-arrow-square-svgrepo-com.svg
-│   │   ├───📄 right-arrow-square-svgrepo-com.svg
-│   │   └───📄 sack-dollar-solid.svg
+├───📁 Icons/  
+│   │   ├───📄 croix-plus.png  
+│   │   ├───📄 edit.svg  
+│   │   ├───📄 left-arrow-square-svgrepo-com.svg  
+│   │   ├───📄 right-arrow-square-svgrepo-com.svg  
+│   │   └───📄 sack-dollar-solid.svg  
 │  
 
 Ensuite, nous avons le dossier 📁 Icons/ qui permet de stocker les différentes icones, qui seront utilisés dans les composants constituées de : croix-plus.png, edit.svg, eft-arrow-square-svgrepo-com.svg et sack-dollar-solid.svg.
 
-│   ├───📁 img/
-│   │   ├───📄 frenchFlag.png
-│   │   └───📄 ukFlag.png
+│   ├───📁 img/  
+│   │   ├───📄 frenchFlag.png  
+│   │   └───📄 ukFlag.png  
 
 Le dossier 📁 img/ est constitué de deux images permi lesquelles : frenchFlag.png, ukFlag.png. Ces images sont ensuite utilisées dans App.vue.
 
-│   ├───📁 permissions/
-│   │   └───📄 permissions.js
+│   ├───📁 permissions/  
+│   │   └───📄 permissions.js 
 
 Le dossier 📁 permissions/ permet de gérer et appliquer des règles de contrôle d'accès. Dans ce dossier, nous avons un fichier nommé 📄 permissions.js permettant d'attribuer Différentes permissions aux différents types d'utilisateurs : SUPERADMIN, ADMIN, SUPERVISOR, FINANCIAL_ANALYST, DEMO_USER, DEMO_USER_FINANCIAL_ANALYST, FIELD_AGENT.
  
-│   ├───📁 router/
-│   │   └───📄 index.js
+│   ├───📁 router/  
+│   │   └───📄 index.js  
 
 Le dossier 📁 router/ est un dossier qui permet de configurer les différentes routes dans le projet. Dans ce dossier, on a le fichier 📄 index.js qui permet d'afficher et les routes utilisables.
 
-├───📁 stores/
+├───📁 stores/  
 │   │   ├───📄 agriculturalLoanForm.store.js
 │   │   ├───📄 auth.store.js
 │   │   ├───📄 farmer.store.js
