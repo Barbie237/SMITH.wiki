@@ -392,7 +392,7 @@ Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui d�
 
 📄 SoilAnalysis.vue : est un composant qui permet d'afficher et de gérer l'analyse des sols.
 
-📄 Statistics.vue : est un composant qui permet d'afficher et de gérer les statistiques concernant les plantes.
+📄 Statistics.vue : est un composant qui permet d'afficher et de gérer les statistiques concernant les spéculations.
 
 📄 Tasks.vue : est un composant qui permet d'afficher et de gérer les différentes taches concernant les spéculations.
 
@@ -432,7 +432,7 @@ Le dossier 📁 permissions/ permet de gérer et appliquer des règles de contr�
 │   ├───📁 router/
 │   │   └───📄 index.js
 
-Le dossier 📁 router/ est un dossier qui permet de configurer les différentes routes dans le projet. Dans ce dossier, on a le fichier 📄 index.js qui permet d'afficher et gérer la navbar du projet et ainsi que toutes les routes utilisables.
+Le dossier 📁 router/ est un dossier qui permet de configurer les différentes routes dans le projet. Dans ce dossier, on a le fichier 📄 index.js qui permet d'afficher et les routes utilisables.
 
 ├───📁 stores/
 │   │   ├───📄 agriculturalLoanForm.store.js
@@ -488,3 +488,21 @@ groupes de producteurs.
 📄 seed.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux variétés des  mesurer  mesurer  mesurer spéculations(améliorées, locales, hybrides).
 
 📄 soilanalysis.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux analyses des sols.
+
+📄 statistics.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier lié aux statistiques des spéculations.
+
+📄 task.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux taches des spéculations.
+
+📄 taskassignment.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier lié aux taches des spéculations.
+
+📄 user.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux utilisateurs.
+
+📄 zone.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux zones.
+
+│   ├───📁 views/
+│   │   └───📄 AboutView.vue
+
+Le dossier 📁 views est un dossier qui permet de définir les vues de l'application. Dans ce dossier, il y'a un fichier 📄 AboutView.vue qui permet d'implémenter la page About de l'application.
+
+├───📄 App.vue
+Le fichier 📄 App.vue représente le composant racine de l'application. C'est là où est implémenté la navbar de l'application.
