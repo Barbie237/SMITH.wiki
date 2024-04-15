@@ -456,5 +456,35 @@ Le dossier 📁 router/ est un dossier qui permet de configurer les différentes
 │   │   ├───📄 user.store.js
 │   │   └───📄 zone.store.js
 
-Le dossier 📁 stores/ est un dossier 
+Le dossier 📁 stores/ est un dossier chargé de contenie les fichiers Vuex store dédié à la gestion des données et de la logique métier.
 
+📄 agriculturalLoanForm.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à l'analyse agropastorale dans le processus de demande de crédit agricole.
+
+📄 auth.store.js :  est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à la connexion et la deconnexion des utilisateurs.
+
+📄 farmer.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux producteurs.
+
+📄 farmergroup.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux groupes de producteurs.
+
+📄 farmerzone.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux zones de producteurs.
+
+📄 finantial.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux informations finançières des projets.
+
+📄 fullAcess.store.js: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée  aux attributions des accès/permissions des users.
+
+📄 group.store.js: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux groupes de producteurs.
+groupes de producteurs.
+
+📄 impactanalysis.store.js: est un fichier Vuex store dédié à la gestion des données et de la logique métier liée à la mesure de l’impact positif que l’entreprise a sur ses producteurs.
+
+📄 note.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux notes contenues dans l'itinéraire technique d'un projet.
+
+📄 plant.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux spéculations (plantes et animax).
+
+📄 project.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux projets.
+
+📄 recommandation.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux recommendations données pour une spéculation spécifique.
+
+📄 seed.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux variétés des  mesurer  mesurer  mesurer spéculations(améliorées, locales, hybrides).
+
+📄 soilanalysis.store.js : est un fichier Vuex store dédié à la gestion des données et de la logique métier liée aux analyses des sols.
