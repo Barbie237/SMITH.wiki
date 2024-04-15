@@ -35,38 +35,10 @@ npm run build
 Soit l'arborescence principale du projet :
 
 ├───📁 .firebase/
-│   ├───📄 hosting.cHVibGlj.cache
-│   └───📄 hosting.ZGlzdA.cache
 ├───📁 .github/
-│   └───📁 workflows/
-│       └───...
 ├───📁 .vscode/
-│   └───📄 extensions.json
 ├───📁 public/
-│   └───📁 img/
-│       └───...
 ├───📁 src/
-│   ├───📁 assets/
-│   │   └───...
-│   ├───📁 components/
-│   │   └───...
-│   ├───📁 config/
-│   │   └───...
-│   ├───📁 Icons/
-│   │   └───...
-│   ├───📁 img/
-│   │   └───...
-│   ├───📁 permissions/
-│   │   └───...
-│   ├───📁 router/
-│   │   └───...
-│   ├───📁 stores/
-│   │   └───...
-│   ├───📁 views/
-│   │   └───...
-│   ├───📄 App.vue
-│   ├───📄 main.js
-│   └───📄 translate.js
 ├───📄 .firebaserc
 ├───📄 .gitignore
 ├───📄 firebase.json
@@ -76,7 +48,6 @@ Soit l'arborescence principale du projet :
 ├───📄 README.md
 ├───📄 static.json
 └───📄 vite.config.js
-
 
 
 Le dossier 📁 .firebase contient des fichiers cachés pour Firebase Hosting, un service qui vous permet de déployer et d'héberger votre application Vue.js sur le Web. Ces fichiers de cache utilisés par Firebase Hosting sont des fichiers qui sont générés et utilisés pour améliorer les performances de votre application web.
@@ -429,4 +400,61 @@ Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui d�
 
 📄 users.vue : est un composant qui permet d'afficher et de gérer les différents utilisateurs et leurs droits de la plateforme.
 
+│   ├───📁 config/
+│   │   ├───📄 apikey.js
+│   │   └───📄 config.js
+
+A coté du dossier 📁 components, nous avons aussi le dossier 📁 config/ qui est utilisé pour stocker des configurations spécifiques à l'application, en les séparant du code source principal. Dans ce dossierm nous avons deux fichiers : 
+* 📄 apikey.js : qui continet des informations sensibles liées à la clé d'API Firebase.
+* 📄 config.js : stocke diverses configurations générales de l'application conçernant les types d'utilisateurs.
+
+├───📁 Icons/
+│   │   ├───📄 croix-plus.png
+│   │   ├───📄 edit.svg
+│   │   ├───📄 left-arrow-square-svgrepo-com.svg
+│   │   ├───📄 right-arrow-square-svgrepo-com.svg
+│   │   └───📄 sack-dollar-solid.svg
+│  
+
+Ensuite, nous avons le dossier 📁 Icons/ qui permet de stocker les différentes icones, qui seront utilisés dans les composants constituées de : croix-plus.png, edit.svg, eft-arrow-square-svgrepo-com.svg et sack-dollar-solid.svg.
+
+│   ├───📁 img/
+│   │   ├───📄 frenchFlag.png
+│   │   └───📄 ukFlag.png
+
+Le dossier 📁 img/ est constitué de deux images permi lesquelles : frenchFlag.png, ukFlag.png. Ces images sont ensuite utilisées dans App.vue.
+
+│   ├───📁 permissions/
+│   │   └───📄 permissions.js
+
+Le dossier 📁 permissions/ permet de gérer et appliquer des règles de contrôle d'accès. Dans ce dossier, nous avons un fichier nommé 📄 permissions.js permettant d'attribuer Différentes permissions aux différents types d'utilisateurs : SUPERADMIN, ADMIN, SUPERVISOR, FINANCIAL_ANALYST, DEMO_USER, DEMO_USER_FINANCIAL_ANALYST, FIELD_AGENT.
+ 
+│   ├───📁 router/
+│   │   └───📄 index.js
+
+Le dossier 📁 router/ est un dossier qui permet de configurer les différentes routes dans le projet. Dans ce dossier, on a le fichier 📄 index.js qui permet d'afficher et gérer la navbar du projet et ainsi que toutes les routes utilisables.
+
+├───📁 stores/
+│   │   ├───📄 agriculturalLoanForm.store.js
+│   │   ├───📄 auth.store.js
+│   │   ├───📄 farmer.store.js
+│   │   ├───📄 farmergroup.store.js
+│   │   ├───📄 farmerzone.store.js
+│   │   ├───📄 finantial.store.js
+│   │   ├───📄 fullAcess.store.js
+│   │   ├───📄 group.store.js
+│   │   ├───📄 impactanalysis.store.js
+│   │   ├───📄 note.store.js
+│   │   ├───📄 plant.store.js
+│   │   ├───📄 project.store.js
+│   │   ├───📄 recommandation.store.js
+│   │   ├───📄 seed.store.js
+│   │   ├───📄 soilanalysis.store.js
+│   │   ├───📄 statistics.store.js
+│   │   ├───📄 task.store.js
+│   │   ├───📄 taskassignment.store.js
+│   │   ├───📄 user.store.js
+│   │   └───📄 zone.store.js
+
+Le dossier 📁 stores/ est un dossier 
 
