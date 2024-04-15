@@ -505,4 +505,12 @@ groupes de producteurs.
 Le dossier 📁 views est un dossier qui permet de définir les vues de l'application. Dans ce dossier, il y'a un fichier 📄 AboutView.vue qui permet d'implémenter la page About de l'application.
 
 ├───📄 App.vue
+
 Le fichier 📄 App.vue représente le composant racine de l'application. C'est là où est implémenté la navbar de l'application.
+
+├───📄 main.js
+
+Le fichier 📄 main.js joue un rôle crucial en tant que point d'entrée principal de l'application. Il orchestre le démarrage, la configuration et l'initialisation des différentes composantes essentielles au bon fonctionnement de l'application.
+
+├───📄 translate.js
+Le fichier 📄 translate.js permet de traduire entièrement l'App.
