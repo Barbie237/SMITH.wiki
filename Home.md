@@ -245,3 +245,74 @@ Maintenant, parlons de l'arborescence générale de l'application :
 Le dossier 📁 .github/ contient un autre dossier qui s'appelle 📁 workflows/ qui est un repertoire définissant un workflow GitHub Actions automatisé pour déployer notre application Vue.js sur Firebase Hosting. Ce meme dossier contient ensuite un fichier aui se nomme 📄 firebase-hosting-push.yml
 
 * └───📄 firebase-hosting-push.yml : C'est un fichier qui permet de définir les étapes à suivre pour déployer l'application Vue.js sur Firebase Hosting chaque fois que du code est poussé vers le dépôt GitHub.
+
+├───📁 .vscode/
+Le dossier 📁 .vscode/ est constituée d'un fichier 📄 extensions.json
+* └───📄 extensions.json : Ce fichier JSON stocke des informations sur les extensions Visual Studio Code installées et recommandées pour le projet.
+
+├───📁 public/
+│   └───📁 img/
+│       ├───📄 frenchFlag.png
+│       └───📄 ukFlag.png
+
+Le dossier 📁 public/ est constitué d'un dossier 📁 img/ qui contient deux images : frenchFlag.png et ukFlag.png. Ces deux images sont visibles sur la navbar et permettent aux utilisateurs de changer la langue.
+
+├───📁 src/
+│   ├───📁 assets/
+│   │   ├───📁 css/
+│   │   │   ├───📄 dashboard.css
+│   │   │   └───📄 main.css
+│   │   ├───📁 images/
+│   │   │   ├───📄 icon3.jpeg
+│   │   │   └───📄 logo.png
+│   │   ├───📄 base.css
+│   │   └───📄 logo.svg
+
+Le repertoire 📁 src/ est constitué de plusieurs dossiers parmi lesquels, le dossier 📁 assets/, qui lui à son tour est constitué de deux sous-dossiers : 📁 css/ et 📁 images/
+* Le dossier📁 css/ est composé de deux fichier css: dashboard.css et main.css. Ces fichiers Contrôlent l'apparence visuelle des composants, en définissant les styles pour les éléments HTML.
+* Le dossier 📁 images/ est constitué de deux images icon3.jpeg et logo.png. Ces images sont considérées comme des images statiques utilisées dans l'application. Ces deux images sont visibles dans notre navbar.
+* Les fichiers 📄 base.css et 📄 logo.svg sont deux fichiers statiques de l'app.
+
+├───📁 components/
+│   │   ├───📄 AgriculturalLoanForm.vue
+│   │   ├───📄 ChartCredit.vue
+│   │   ├───📄 ChartFarmerAge.vue
+│   │   ├───📄 ChartFarmerAgeFinanced.vue
+│   │   ├───📄 ChartFarmerGenre.vue
+│   │   ├───📄 ChartFarmerSurvey.vue
+│   │   ├───📄 ChartFinancedSource.vue
+│   │   ├───📄 ChartFinancialFarmer.vue
+│   │   ├───📄 ChartProdFinancedZoneGenre.vue
+│   │   ├───📄 ChartProjectFinanced.vue
+│   │   ├───📄 ChartSource.vue
+│   │   ├───📄 ChartWomenFinanced.vue
+│   │   ├───📄 Dashboard.vue
+│   │   ├───📄 DraftFinancial.vue
+│   │   ├───📄 EditProject.vue
+│   │   ├───📄 EmailVerification.vue
+│   │   ├───📄 Farmer.vue
+│   │   ├───📄 FarmerGroup_.vue
+│   │   ├───📄 FarmersGroup.vue
+│   │   ├───📄 FarmersZone.vue
+│   │   ├───📄 FinancialInfoResume.vue
+│   │   ├───📄 FinancialRisk.vue
+│   │   ├───📄 ForgotPassword.vue
+│   │   ├───📄 FullAccessRequest.vue
+│   │   ├───📄 Home.vue
+│   │   ├───📄 LoanDatasInfosResume.vue
+│   │   ├───📄 Login.vue
+│   │   ├───📄 Map_zone_project.vue
+│   │   ├───📄 NoteForm.vue
+│   │   ├───📄 Plant.vue
+│   │   ├───📄 ProjectDetail.vue
+│   │   ├───📄 ProjectInfoResume.vue
+│   │   ├───📄 ProjectResume.vue
+│   │   ├───📄 Recommandation.vue
+│   │   ├───📄 Signup.vue
+│   │   ├───📄 SoilAnalysis.vue
+│   │   ├───📄 Statistics.vue
+│   │   ├───📄 Tasks.vue
+│   │   ├───📄 TasksAssignments.vue
+│   │   └───📄 users.vue
+Dans le fichier 📁 src, nous avons un composant appelé 📁 components qui définissent les composants réutilisables qui constituent l'interface utilisateur de votre application. Il est constitué de :
+📄 AgriculturalLoanForm.vue : est un composant qui
