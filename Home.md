@@ -49,7 +49,7 @@ Soit l'arborescence principale du projet :
 ├───📄 static.json  
 └───📄 vite.config.js  
 
-├───📁 # **.firebase/**  
+├───📁 # **firebase/**  
 Le dossier 📁 **.firebase** contient des fichiers cachés pour Firebase Hosting, un service qui permet de déployer et d'héberger notre application Vue.js sur le Web. Ces fichiers de cache utilisés par Firebase Hosting sont des fichiers qui sont générés et utilisés pour améliorer les performances de l'application.
 
 ├───📁 ##**.github/**
